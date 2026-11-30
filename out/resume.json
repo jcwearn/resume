@@ -340,7 +340,7 @@
       },
       {
         "label": "Infrastructure",
-        "text": "Kubernetes (k3s), Docker, FluxCD & GitOps, Helm, Ansible, CloudFormation, AWS, GCP, Envoy, Nginx"
+        "text": "Kubernetes (k3s), Docker, FluxCD & GitOps, Helm, Terraform/OpenTofu, Ansible, CloudFormation, AWS, GCP, Envoy, Nginx"
       },
       {
         "label": "Observability",
